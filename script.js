@@ -3,7 +3,7 @@ document.getElementById("browser").textContent =
 
 function openDiagnostics() {
     window.location.href =
-        "https://YOUR-USERNAME.github.io/PS4-14.02-HOST/";
+        "https://ceferovosman2-a11y.github.io/PS4-14.02-HOST/";
 }
 
 function openGoldhenInfo() {
